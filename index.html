@@ -5,21 +5,21 @@
   <meta name="google-site-verification" content="tSY_lTZdYrPKaMsZSgKdF71YxLXFnHpyFeCLCrRuX8M" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Top Signal Leak — #1 Forex & Gold Signal Channel Directory | 141+ Verified Channels</title>
-  <meta name="description" content="Discover 141 best free forex and gold trading signal channels on Telegram. XAUUSD, EURUSD, NAS100, ICT, SMC, CRT strategies — all handpicked, verified and." />
+  <title>Top Signal Leak — #1 Forex & Gold Signal Channel Directory | 144+ Verified Channels</title>
+  <meta name="description" content="Discover 144 best free forex and gold trading signal channels on Telegram. XAUUSD, EURUSD, NAS100, ICT, SMC, CRT strategies — all handpicked, verified and." />
   <meta name="keywords" content="best forex signal telegram, free gold signal, xauusd signal telegram, ICT signal, SMC signal, CRT signal, NAS100 signal, forex signal channel list, top signal leak, tslforexshop" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://topsignalleaks.netlify.app/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Top Signal Leak — 141+ Best Forex & Gold Signal Channels" />
+  <meta property="og:title" content="Top Signal Leak — 144+ Best Forex & Gold Signal Channels" />
   <meta property="og:description" content="The ultimate directory of free, verified Telegram forex signal channels. XAUUSD, Gold, ICT, SMC, NAS100 — all in one place." />
   <meta property="og:url" content="https://topsignalleaks.netlify.app/" />
   <meta property="og:site_name" content="Top Signal Leak" />
   <meta property="og:image" content="https://topsignalleaks.netlify.app/logos/tsl_logo.jpg">
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Top Signal Leak — 141+ Best Forex Signal Channels" />
+  <meta name="twitter:title" content="Top Signal Leak — 144+ Best Forex Signal Channels" />
   <meta name="twitter:description" content="Free, verified Telegram forex signal channels directory. Join now!" />
 
   <!-- Fonts -->
@@ -790,6 +790,92 @@
       .footer-newsletter { padding: 32px 16px; }
       .footer-newsletter h3 { font-size: 22px; }
     }
+
+    /* ═══════════════════════════════════════════
+       NEWEST ITEM
+    ═══════════════════════════════════════════ */
+    .newest-item {
+      position: relative; z-index: 1;
+      max-width: 1320px; margin: 0 auto 60px;
+      padding: 0 24px;
+    }
+    .ni-head {
+      display: flex; align-items: baseline; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px; margin-bottom: 24px;
+    }
+    .ni-title {
+      font-family: var(--font-head); font-size: 20px; font-weight: 700;
+      color: var(--c-white);
+    }
+    .ni-sub { font-size: 13px; color: var(--c-muted); }
+    .ni-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: var(--gap);
+    }
+    .ni-card {
+      position: relative;
+      background: var(--c-surface);
+      border: 1px solid var(--b-white);
+      border-radius: var(--r-lg);
+      padding: 24px;
+      display: flex; flex-direction: column; gap: 16px;
+      transition: var(--tr);
+      overflow: hidden;
+    }
+    .ni-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      border-radius: var(--r-lg);
+      background: linear-gradient(135deg, rgba(245,200,66,0.04), transparent 50%);
+      opacity: 0; transition: var(--tr); pointer-events: none;
+    }
+    .ni-card::after {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--c-gold), var(--c-orange), transparent);
+      opacity: 0; transition: var(--tr);
+    }
+    .ni-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(245,200,66,0.3);
+      box-shadow: var(--sh-card-h), 0 0 30px rgba(245,200,66,0.1);
+      background: var(--c-surface-2);
+    }
+    .ni-card:hover::before { opacity: 1; }
+    .ni-card:hover::after { opacity: 1; }
+    .ni-card-head { display: flex; align-items: center; gap: 14px; }
+    .ni-card-avatar { position: relative; flex-shrink: 0; }
+    .ni-card-img {
+      width: 56px; height: 56px; border-radius: var(--r-md);
+      object-fit: cover;
+      border: 1px solid var(--b-white-2);
+      background: var(--c-surface-2);
+    }
+    .ni-card-img-fallback {
+      width: 56px; height: 56px; border-radius: var(--r-md);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-head); font-size: 20px; font-weight: 800; color: #fff;
+      border: 1px solid var(--b-white-2);
+      flex-shrink: 0;
+    }
+    .ni-card-info { flex: 1; min-width: 0; }
+    .ni-card-name {
+      font-family: var(--font-head); font-size: 16px; font-weight: 700;
+      color: var(--c-white); margin-bottom: 6px; line-height: 1.3;
+    }
+    .ni-card-name a { color: var(--c-white); transition: var(--tr); }
+    .ni-card-name a:hover { color: var(--c-gold); }
+    .ni-card-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .ni-card-desc {
+      font-size: 14px; color: var(--c-muted-2); line-height: 1.6;
+      -webkit-line-clamp: 3; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .ni-card-foot {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    @media (max-width: 768px) {
+      .newest-item { padding: 0 16px; }
+      .ni-grid { grid-template-columns: 1fr; }
+    }
   </style>
 
 <style>.seo-introduction{position:relative;z-index:1;max-width:900px;margin:0 auto 50px;padding:32px 24px;color:#94a3b8}.seo-introduction h2{font-family:var(--font-head);color:var(--c-gold);font-size:24px;margin:24px 0 10px}.seo-introduction p{font-size:15px;line-height:1.7;margin-bottom:14px}</style>
@@ -842,7 +928,7 @@
   <div class="nav-center">
     <div class="nav-pill">
       <span class="pill-dot" aria-hidden="true"></span>
-      <span id="totalCount">141+ Channels</span>
+      <span id="totalCount">144+ Channels</span>
     </div>
   </div>
   <div class="nav-actions">
@@ -855,7 +941,7 @@
 <header class="hero" role="banner">
   <div class="hero-eyebrow">
     <span class="pill-dot" aria-hidden="true"></span>
-    LIVE &nbsp;·&nbsp; 141+ Active Channels &nbsp;·&nbsp; Updated Daily
+    LIVE &nbsp;·&nbsp; 144+ Active Channels &nbsp;·&nbsp; Updated Daily
   </div>
   <h1 class="hero-h1">
     The World's Best<br/>
@@ -868,7 +954,7 @@
   </p>
   <div class="hero-stats" role="list">
     <div class="hs-item" role="listitem">
-      <div class="hs-num" id="heroCount" data-target="141">0</div>
+      <div class="hs-num" id="heroCount" data-target="144">0</div>
       <div class="hs-label">Signal Channels</div>
     </div>
     <div class="hs-item" role="listitem">
@@ -896,7 +982,7 @@
     <div class="hiw-icon">🔍</div>
     <div class="hiw-num">STEP 01</div>
     <div class="hiw-title">Browse Channels</div>
-    <div class="hiw-desc">Explore 141+ verified signal channels filtered by strategy and pair</div>
+    <div class="hiw-desc">Explore 144+ verified signal channels filtered by strategy and pair</div>
   </div>
   <div class="hiw-step">
     <div class="hiw-icon">👆</div>
@@ -1206,11 +1292,17 @@
   <p class="card-desc" itemprop="description">In-depth gold and forex research signals combining fundamental and technical analysis for XAUUSD.</p><div class="card-divider"></div>
   <div class="card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join Gold Forex Research via Telegram">✈️ Join</a><a href="https://t.me/GFR_Signals" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit Gold Forex Research vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
 </article>
+<article class="ch-card" data-newest="4000" data-order="4000" data-tags="gold,forex" data-name="gold signals vip" data-new-badge="1" data-description="Daily gold XAUUSD forex signals for day and swing trading, covering gold/XAUUSD, silver and EURUSD. VIP signals are offered in the channel&#x27;s premium group." itemscope itemtype="https://schema.org/Organization">
+  <div class="card-head"><div class="card-avatar"><img class="card-img" src="logos/gold_signals_vip.png" srcset="logos/gold_signals_vip.png 1x, logos/gold_signals_vip@2x.png 2x" width="56" height="56" alt="Gold Signals VIP Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="card-img-fallback" style="background:linear-gradient(135deg,#f5c842,#c49b0a);display:none;">GS</div></div><div class="card-info"><h3 class="card-name" itemprop="name" title="Gold Signals VIP">Gold Signals VIP</h3><div class="card-tags" aria-label="Categories"><span class="ctag ctag-gold">Gold</span><span class="ctag ctag-forex">Forex</span></div></div></div>
+  <p class="card-desc" itemprop="description">Daily gold XAUUSD forex signals for day and swing trading, covering gold/XAUUSD, silver and EURUSD. VIP signals are offered in the channel&#x27;s premium group.</p><div class="card-divider"></div>
+  <div class="card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join Gold Signals VIP via Telegram">✈️ Join</a><a href="https://t.me/gold_signals" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit Gold Signals VIP vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
+</article>
 <article class="ch-card" data-order="45" data-tags="gold" data-name="gold sniper by easy forex pips" data-description="sniper-precision xauusd gold signals from easy forex pips — targeting high-accuracy gold trade entries." itemscope itemtype="https://schema.org/Organization">
   <div class="card-head"><div class="card-avatar"><img class="card-img" src="logos/gold_sniper_by_easy_forex_pips.jpg" alt="Gold Sniper by Easy Forex Pips Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="card-img-fallback" style="background:linear-gradient(135deg,#f97316,#dc2626);display:none;">GS</div></div><div class="card-info"><h3 class="card-name" itemprop="name" title="Gold Sniper by Easy Forex Pips">Gold Sniper by Easy Forex Pips</h3><div class="card-tags" aria-label="Categories"><span class="ctag ctag-gold">Gold</span></div></div></div>
   <p class="card-desc" itemprop="description">Sniper-precision XAUUSD gold signals from Easy Forex Pips — targeting high-accuracy gold trade entries.</p><div class="card-divider"></div>
   <div class="card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join Gold Sniper by Easy Forex Pips via Telegram">✈️ Join</a><a href="https://t.me/goldsnipers11" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit Gold Sniper by Easy Forex Pips vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
 </article>
+
 <article class="ch-card" data-order="46" data-tags="gold" data-name="gold sniper signal" data-description="elite gold sniper signals targeting precise xauusd entry and exit points with sniper-level accuracy." itemscope itemtype="https://schema.org/Organization">
   <div class="card-head"><div class="card-avatar"><img class="card-img" src="logos/gold_sniper_signal.jpg" alt="Gold Sniper Signal Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="card-img-fallback" style="background:linear-gradient(135deg,#06b6d4,#0284c7);display:none;">GS</div></div><div class="card-info"><h3 class="card-name" itemprop="name" title="Gold Sniper Signal">Gold Sniper Signal</h3><div class="card-tags" aria-label="Categories"><span class="ctag ctag-gold">Gold</span></div></div></div>
   <p class="card-desc" itemprop="description">Elite gold sniper signals targeting precise XAUUSD entry and exit points with sniper-level accuracy.</p><div class="card-divider"></div>
@@ -1307,7 +1399,12 @@
   <div class="card-head"><div class="card-avatar"><img class="card-img" src="logos/lingrid_forex_signals.jpg" alt="Lingrid Forex Signals Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="card-img-fallback" style="background:linear-gradient(135deg,#f97316,#dc2626);display:none;">LF</div></div><div class="card-info"><h3 class="card-name" itemprop="name" title="Lingrid Forex Signals">Lingrid Forex Signals</h3><div class="card-tags" aria-label="Categories"><span class="ctag ctag-forex">Forex</span><span class="ctag ctag-gold">Gold</span></div></div></div>
   <p class="card-desc" itemprop="description">Lingrid&#x27;s trusted forex and gold signals with consistent daily alerts and transparent performance records.</p><div class="card-divider"></div>
   <div class="card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join Lingrid Forex Signals via Telegram">✈️ Join</a><a href="https://t.me/lingridchannel" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit Lingrid Forex Signals vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
+</article><article class="ch-card" data-newest="4000" data-order="4000" data-tags="forex" data-name="liquidity trading" data-new-badge="1" data-description="Public Telegram channel focused on liquidity trading concepts. Channel admin: @Liquidity_TEAM1." itemscope itemtype="https://schema.org/Organization">
+  <div class="card-head"><div class="card-avatar"><img class="card-img" src="logos/liquidity_trading.png" srcset="logos/liquidity_trading.png 1x, logos/liquidity_trading@2x.png 2x" width="56" height="56" alt="Liquidity Trading Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="card-img-fallback" style="background:linear-gradient(135deg,#0ea5e9,#0284c7);display:none;">LT</div></div><div class="card-info"><h3 class="card-name" itemprop="name" title="Liquidity Trading">Liquidity Trading</h3><div class="card-tags" aria-label="Categories"><span class="ctag ctag-forex">Forex</span></div></div></div>
+  <p class="card-desc" itemprop="description">Public Telegram channel focused on liquidity trading concepts. Channel admin: @Liquidity_TEAM1.</p><div class="card-divider"></div>
+  <div class="card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join Liquidity Trading via Telegram">✈️ Join</a><a href="https://t.me/+53cnoykE8Is4OTI0" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit Liquidity Trading vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
 </article>
+
 <article class="ch-card" data-order="0" data-newest="300" data-tags="gold" data-name="london edge-gold" data-newest="700" data-description="london edge-gold delivers professional xauusd gold trading signals based on london session price action and institutional analysis." itemscope itemtype="https://schema.org/Organization">
   <div class="card-head"><div class="card-avatar"><img class="card-img" src="logos/london_edge_gold.jpg" alt="London Edge-Gold Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="card-img-fallback" style="background:linear-gradient(135deg,#f5c842,#c9a000);display:none;">LE</div></div><div class="card-info"><h3 class="card-name" itemprop="name" title="London Edge-Gold">London Edge-Gold</h3><div class="card-tags" aria-label="Categories"><span class="ctag ctag-gold">Gold</span></div></div></div>
   <p class="card-desc" itemprop="description">London Edge-Gold delivers professional XAUUSD gold trading signals based on London session price action and institutional analysis.</p><div class="card-divider"></div>
@@ -1488,7 +1585,12 @@
   <div class="card-head"><div class="card-avatar"><img class="card-img" src="logos/smc_gold_expert.jpg" alt="SMC Gold Expert Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="card-img-fallback" style="background:linear-gradient(135deg,#f5c842,#c9a000);display:none;">SG</div></div><div class="card-info"><h3 class="card-name" itemprop="name" title="SMC Gold Expert">SMC Gold Expert</h3><div class="card-tags" aria-label="Categories"><span class="ctag ctag-gold">Gold</span><span class="ctag ctag-ict">ICT/SMC</span></div></div></div>
   <p class="card-desc" itemprop="description">Expert SMC gold signals targeting XAUUSD institutional levels using Smart Money Concept analysis.</p><div class="card-divider"></div>
   <div class="card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join SMC Gold Expert via Telegram">✈️ Join</a><a href="https://t.me/SMCGOLDEXPERT08" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit SMC Gold Expert vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
+</article><article class="ch-card" data-newest="4000" data-order="4000" data-tags="ict" data-name="smc liquidity (bookmap)" data-new-badge="1" data-description="Covers BookMap and Smart Money Concepts, with daily insights, strategy breakdowns and live setups." itemscope itemtype="https://schema.org/Organization">
+  <div class="card-head"><div class="card-avatar"><img class="card-img" src="logos/smc_liquidity_bookmap.png" srcset="logos/smc_liquidity_bookmap.png 1x, logos/smc_liquidity_bookmap@2x.png 2x" width="56" height="56" alt="SMC Liquidity (BOOKMAP) Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="card-img-fallback" style="background:linear-gradient(135deg,#a855f7,#7c3aed);display:none;">SM</div></div><div class="card-info"><h3 class="card-name" itemprop="name" title="SMC Liquidity (BOOKMAP)">SMC Liquidity (BOOKMAP)</h3><div class="card-tags" aria-label="Categories"><span class="ctag ctag-ict">ICT/SMC</span></div></div></div>
+  <p class="card-desc" itemprop="description">Covers BookMap and Smart Money Concepts, with daily insights, strategy breakdowns and live setups.</p><div class="card-divider"></div>
+  <div class="card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join SMC Liquidity (BOOKMAP) via Telegram">✈️ Join</a><a href="https://t.me/SMCKILLERZONE" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit SMC Liquidity (BOOKMAP) vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
 </article>
+
 <article class="ch-card" data-order="90" data-tags="ict,forex" data-name="smc pips zone" data-description="smart money concept pip zone signals identifying high-probability forex entry areas for maximum profit." itemscope itemtype="https://schema.org/Organization">
   <div class="card-head"><div class="card-avatar"><img class="card-img" src="logos/smc_pips_zone.jpg" alt="SMC Pips Zone Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="card-img-fallback" style="background:linear-gradient(135deg,#0ea5e9,#0284c7);display:none;">SP</div></div><div class="card-info"><h3 class="card-name" itemprop="name" title="SMC Pips Zone">SMC Pips Zone</h3><div class="card-tags" aria-label="Categories"><span class="ctag ctag-ict">ICT/SMC</span><span class="ctag ctag-forex">Forex</span></div></div></div>
   <p class="card-desc" itemprop="description">Smart Money Concept pip zone signals identifying high-probability forex entry areas for maximum profit.</p><div class="card-divider"></div>
@@ -1627,7 +1729,7 @@
   <div class="card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join Tokmat Gold Hunter (TGH) via Telegram">✈️ Join</a><a href="https://t.me/tokmatgoldhunter7" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit Tokmat Gold Hunter (TGH) vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
 </article>
 <article class="ch-card" data-order="999" data-newest="500" data-tags="gold,ict" data-name="trade edge (gold)" data-description="smc analysis zone — trade edge provides institutional-grade gold signals using smart money concepts smc market structure and supply-demand zone analysis for xauusd." itemscope itemtype="https://schema.org/Organization">
-  <div class="card-head"><div class="card-avatar"><img class="card-img" src="logos/rc_traders_vip.jpg" alt="Trade Edge (Gold) Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="card-img-fallback" style="background:linear-gradient(135deg,#f5c842,#c9a000);display:none;">TE</div></div><div class="card-info"><h3 class="card-name" itemprop="name" title="Trade Edge (Gold)">Trade Edge (Gold)</h3><div class="card-tags" aria-label="Categories"><span class="ctag ctag-gold">Gold</span><span class="ctag ctag-ict">ICT/SMC</span></div></div></div>
+  <div class="card-head"><div class="card-avatar"><img class="card-img" src="logos/tradeedgeofficial.jpg" alt="Trade Edge (Gold) Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="card-img-fallback" style="background:linear-gradient(135deg,#f5c842,#c9a000);display:none;">TE</div></div><div class="card-info"><h3 class="card-name" itemprop="name" title="Trade Edge (Gold)">Trade Edge (Gold)</h3><div class="card-tags" aria-label="Categories"><span class="ctag ctag-gold">Gold</span><span class="ctag ctag-ict">ICT/SMC</span></div></div></div>
   <p class="card-desc" itemprop="description">SMC Analysis Zone — Trade Edge provides institutional-grade gold signals using Smart Money Concepts (SMC), market structure, and supply-demand zone analysis for XAUUSD.</p><div class="card-divider"></div>
   <div class="card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join Trade Edge (Gold) via Telegram">✈️ Join</a><a href="https://t.me/tradeedgeofficial" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit Trade Edge (Gold) vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
 </article>
@@ -1703,11 +1805,37 @@
 </article>
 </main>
 
+
+<!-- ── NEWEST ITEM ── -->
+<section class="newest-item" aria-labelledby="newest-item-title">
+  <div class="ni-head">
+    <h2 class="ni-title" id="newest-item-title">Newest Item</h2>
+    <span class="ni-sub">Latest channels added to the directory</span>
+  </div>
+  <div class="ni-grid">
+<article class="ni-card" itemscope itemtype="https://schema.org/Organization">
+  <div class="ni-card-head"><div class="ni-card-avatar"><img class="ni-card-img" src="logos/gold_signals_vip.png" srcset="logos/gold_signals_vip.png 1x, logos/gold_signals_vip@2x.png 2x" width="56" height="56" alt="Gold Signals VIP Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="ni-card-img-fallback" style="background:linear-gradient(135deg,#f5c842,#c49b0a);display:none;">GS</div></div><div class="ni-card-info"><h3 class="ni-card-name" itemprop="name"><a href="https://t.me/gold_signals" target="_blank" rel="noopener noreferrer">Gold Signals VIP</a></h3><div class="ni-card-tags"><span class="ctag ctag-gold">Gold</span><span class="ctag ctag-forex">Forex</span></div></div></div>
+  <p class="ni-card-desc" itemprop="description">Daily gold XAUUSD forex signals for day and swing trading, covering gold/XAUUSD, silver and EURUSD. VIP signals are offered in the channel&#x27;s premium group.</p>
+  <div class="ni-card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join Gold Signals VIP via Telegram">✈️ Join</a><a href="https://t.me/gold_signals" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit Gold Signals VIP vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
+</article>
+<article class="ni-card" itemscope itemtype="https://schema.org/Organization">
+  <div class="ni-card-head"><div class="ni-card-avatar"><img class="ni-card-img" src="logos/liquidity_trading.png" srcset="logos/liquidity_trading.png 1x, logos/liquidity_trading@2x.png 2x" width="56" height="56" alt="Liquidity Trading Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="ni-card-img-fallback" style="background:linear-gradient(135deg,#0ea5e9,#0284c7);display:none;">LT</div></div><div class="ni-card-info"><h3 class="ni-card-name" itemprop="name"><a href="https://t.me/+53cnoykE8Is4OTI0" target="_blank" rel="noopener noreferrer">Liquidity Trading</a></h3><div class="ni-card-tags"><span class="ctag ctag-forex">Forex</span></div></div></div>
+  <p class="ni-card-desc" itemprop="description">Public Telegram channel focused on liquidity trading concepts. Channel admin: @Liquidity_TEAM1.</p>
+  <div class="ni-card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join Liquidity Trading via Telegram">✈️ Join</a><a href="https://t.me/+53cnoykE8Is4OTI0" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit Liquidity Trading vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
+</article>
+<article class="ni-card" itemscope itemtype="https://schema.org/Organization">
+  <div class="ni-card-head"><div class="ni-card-avatar"><img class="ni-card-img" src="logos/smc_liquidity_bookmap.png" srcset="logos/smc_liquidity_bookmap.png 1x, logos/smc_liquidity_bookmap@2x.png 2x" width="56" height="56" alt="SMC Liquidity (BOOKMAP) Telegram channel logo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="ni-card-img-fallback" style="background:linear-gradient(135deg,#a855f7,#7c3aed);display:none;">SM</div></div><div class="ni-card-info"><h3 class="ni-card-name" itemprop="name"><a href="https://t.me/SMCKILLERZONE" target="_blank" rel="noopener noreferrer">SMC Liquidity (BOOKMAP)</a></h3><div class="ni-card-tags"><span class="ctag ctag-ict">ICT/SMC</span></div></div></div>
+  <p class="ni-card-desc" itemprop="description">Covers BookMap and Smart Money Concepts, with daily insights, strategy breakdowns and live setups.</p>
+  <div class="ni-card-foot"><a href="https://t.me/tslforexshop" class="btn-join" target="_blank" rel="noopener noreferrer" aria-label="Join SMC Liquidity (BOOKMAP) via Telegram">✈️ Join</a><a href="https://t.me/SMCKILLERZONE" class="btn-vendor" target="_blank" rel="noopener noreferrer" aria-label="Visit SMC Liquidity (BOOKMAP) vendor link" itemprop="sameAs">🔗 Vendor Link</a></div>
+</article>
+  </div>
+</section>
+
 <!-- ── FOOTER — Enhanced ── -->
 <footer class="site-footer" role="contentinfo">
   <div class="footer-newsletter">
     <h3>Ready to <span>Level Up</span> Your Trading?</h3>
-    <p>Get access to 141+ forex and gold signal channels. Join our community on Telegram.</p>
+    <p>Get access to 144+ forex and gold signal channels. Join our community on Telegram.</p>
     <a href="https://t.me/tslforexshop" class="btn-subscribe" target="_blank" rel="noopener noreferrer">✈️ Join Our Telegram</a>
   </div>
   <div class="footer-main">
@@ -1968,10 +2096,13 @@ const CHANNELS = [
   { name:"VIP FX Elite Club", avatarUrl:"logos/vip_fx_elite_club.jpg", user:"Fx_elite_club", url:"https://t.me/Fx_elite_club", tags:["forex","vip"], desc:"Elite VIP forex club with exclusive signals and premium market access for serious forex traders." },
   { name:"VIP Gold Trader Alliance", avatarUrl:"logos/vip_gold_trader_alliance.jpg", user:"BrianTradingForex", url:"https://t.me/BrianTradingForex", tags:["gold","vip"], desc:"VIP gold trader alliance delivering exclusive XAUUSD signals with alliance-level market intelligence." },
   { name:"HK Trades - High RR", avatarUrl:"logos/hk_trades_high_rr.jpg", user:"hktradeideas", url:"https://t.me/hktradeideas", tags:["gold"], newest:600, desc:"HK Trade Ideas provides gold market analysis with actionable trading insights for traders." },
-  { name:"Trade Edge (Gold)", avatarUrl:"logos/rc_traders_vip.jpg", user:"tradeedgeofficial", url:"https://t.me/tradeedgeofficial", tags:["gold","ict"], newest:500, desc:"SMC Analysis Zone — Trade Edge provides institutional-grade gold signals using Smart Money Concepts (SMC), market structure, and supply-demand zone analysis for XAUUSD." },
+  { name:"Trade Edge (Gold)", avatarUrl:"logos/tradeedgeofficial.jpg", user:"tradeedgeofficial", url:"https://t.me/tradeedgeofficial", tags:["gold","ict"], newest:500, desc:"SMC Analysis Zone — Trade Edge provides institutional-grade gold signals using Smart Money Concepts (SMC), market structure, and supply-demand zone analysis for XAUUSD." },
   { name:"Wanda FOREX (SMC)", avatarUrl:"logos/wanda_forex_smc.jpg", user:"WandaForexSMC", url:"https://t.me/WandaForexSMC", tags:["forex","ict"], desc:"Wanda Forex SMC signals using Smart Money Concept for identifying institutional forex trade setups." },
   { name:"Wave Trader Pro", avatarUrl:"logos/wave_trader_pro.jpg", user:"wavetraderpro", url:"https://t.me/wavetraderpro", tags:["forex","gold"], desc:"Pro wave trader signals using Elliott Wave and market cycle theory for forex and gold trading." },{ name:"Wolfx Signals", avatarUrl:"logos/wolfx_signals.jpg", user:"wolfxsignals_free", url:"https://t.me/wolfxsignals_free", tags:["forex","gold"], desc:"Wolf-pack forex signals — one of the most followed free signal channels covering gold and major pairs." },
-  { name:"XOX Forex Club", user:null, avatarUrl:"logos/xox_forex_club.jpg", url:"https://t.me/joinchat/w_nR99MsmlI2OTc9", tags:["forex"], desc:"XOX Forex Club community signals with kisses and hugs style trading — friendly forex signal group." },{ name:"ZA Gold Scalper", avatarUrl:"logos/za_gold_scalper.jpg", user:"ZAGoldScalper", url:"https://t.me/ZAGoldScalper", tags:["gold"], desc:"South African gold scalping signals with fast XAUUSD entries targeting short-term gold price moves." }].sort((a,b) => a.name.localeCompare(b.name));
+  { name:"XOX Forex Club", user:null, avatarUrl:"logos/xox_forex_club.jpg", url:"https://t.me/joinchat/w_nR99MsmlI2OTc9", tags:["forex"], desc:"XOX Forex Club community signals with kisses and hugs style trading — friendly forex signal group." },{ name:"ZA Gold Scalper", avatarUrl:"logos/za_gold_scalper.jpg", user:"ZAGoldScalper", url:"https://t.me/ZAGoldScalper", tags:["gold"], desc:"South African gold scalping signals with fast XAUUSD entries targeting short-term gold price moves." },
+  { name:"Gold Signals VIP", avatarUrl:"logos/gold_signals_vip.png", user:null, url:"https://t.me/gold_signals", tags:["gold","forex"], desc:"Daily gold XAUUSD forex signals for day and swing trading, covering gold/XAUUSD, silver and EURUSD. VIP signals are offered in the channel's premium group." },
+  { name:"Liquidity Trading", avatarUrl:"logos/liquidity_trading.png", user:null, url:"https://t.me/+53cnoykE8Is4OTI0", tags:["forex"], desc:"Public Telegram channel focused on liquidity trading concepts. Channel admin: @Liquidity_TEAM1." },
+  { name:"SMC Liquidity (BOOKMAP)", avatarUrl:"logos/smc_liquidity_bookmap.png", user:null, url:"https://t.me/SMCKILLERZONE", tags:["ict"], desc:"Covers BookMap and Smart Money Concepts, with daily insights, strategy breakdowns and live setups." }].sort((a,b) => a.name.localeCompare(b.name));
 
 /* ═══════════════════════════════════════════
    ADD RANKING BADGES & STATUS BADGES
@@ -1991,16 +2122,16 @@ const CHANNELS = [
 
     // Verified badge removed per user request
 
-    // New badge (data-newest=1)
-    if (card.dataset.newest === '1') {
+    // New badge (data-newest=1, or explicitly marked data-new-badge)
+    if (card.dataset.newest === '1' || card.dataset.newBadge === '1') {
       const newBadge = document.createElement('span');
       newBadge.className = 'status-badge badge-new';
       newBadge.textContent = '✨ New';
       statusDiv.appendChild(newBadge);
     }
 
-    // Trending badge (has data-newest with any value)
-    if (card.dataset.newest && card.dataset.newest !== '1') {
+    // Trending badge (has data-newest with any value, and is not marked as New)
+    if (card.dataset.newest && card.dataset.newest !== '1' && card.dataset.newBadge !== '1') {
       const trendBadge = document.createElement('span');
       trendBadge.className = 'status-badge badge-trending';
       trendBadge.textContent = '🔥 Trending';
@@ -2027,9 +2158,9 @@ const CHANNELS = [
     "@context": "https://schema.org",
     "@type": "ItemList",
     "name": "Best Forex & Gold Signal Channels on Telegram",
-    "description": "Curated list of 141 best free forex and gold trading signal channels on Telegram",
+    "description": "Curated list of 144 best free forex and gold trading signal channels on Telegram",
     "url": "https://topsignalleaks.netlify.app",
-    "numberOfItems": 141,
+    "numberOfItems": 144,
     "itemListElement": items
   };
   const el = document.createElement('script');
